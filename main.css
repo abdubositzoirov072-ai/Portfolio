@@ -248,3 +248,74 @@ span {
     box-shadow: -6px -7px 30px 2px rgba(0, 0, 0, 0.26) ;
     transform: scale(1.01);
 }
+
+
+
+.projects {
+    text-align: center;
+    padding-top: 100px;
+    background-color:   #DDF7F9;
+}
+
+.projects h1 {
+    font-size: 2.5rem;
+    color: var(--secondary);
+}
+
+.projects h1 span {
+    color: #FFB247;
+}
+
+.project-container {
+    display: flex;
+   flex-direction:column;
+   gap: 26px;
+}
+
+.row-1 {
+    display: flex;
+    gap: 30px;
+    justify-content: space-between;
+}
+
+.row-1 img {
+    width: 550px;
+    
+}
+
+.row-2 img {
+    width: 750px;
+}
+
+.row-2 {
+    margin-top: 50px;
+}
+
+.row-1 a img {
+    width: 100%;
+
+}
+
+.row-2 a img {
+    width: 60%;
+    margin: 0 auto;
+}
+
+.row-1 a {
+    background-color: #FFB247;
+    color: var(--secondary);
+    text-decoration: none;
+}
+
+.row-1 a span {
+    color: var(--secondary);
+}
+
+.row-2 a {
+    background-color: #FFB247;
+    text-decoration: none;
+}
+
+.row-2 a span {
+    color: var(--secondary);
+}
